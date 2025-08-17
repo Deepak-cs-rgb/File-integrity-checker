@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "created_at": "2025-08-17T04:08:29Z",
+    "root": "/mnt/data/file-integrity-checker",
+    "algo": "sha256",
+    "exclude": [],
+    "follow_symlinks": false
+  },
+  "files": {
+    "README.md": {
+      "size": 2620,
+      "mtime": 1755403709.3797755,
+      "sha256": "bf58614252a8b06fc6afc7311e1cf8372dd8900d5dfdecc745125b62f638a00c"
+    }
+  }
+}
